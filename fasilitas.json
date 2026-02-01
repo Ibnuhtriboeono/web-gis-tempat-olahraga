@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "GOR Samudra",
+        "kategori": "GOR",
+        "kecamatan": "Medan Kota",
+        "luas": 3500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [98.7075619, 3.5992607]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Stadion Kebun Bunga",
+        "kategori": "Stadion",
+        "kecamatan": "Medan Petisah",
+        "luas": 12000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [98.670867, 3.588049]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "GOR Veteran",
+        "kategori": "GOR",
+        "kecamatan": "Medan Timur",
+        "luas": 4200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [98.6852965, 3.5917908]
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Stadion Teladan",
+        "kecamatan": "Medan Kota",
+        "luas_m2": 85000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [98.6949, 3.5654],
+          [98.6964, 3.5654],
+          [98.6964, 3.5646],
+          [98.6949, 3.5646],
+          [98.6949, 3.5654]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Stadion Kebun Bunga",
+        "kecamatan": "Medan Petisah",
+        "luas_m2": 42000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [98.6702, 3.5884],
+          [98.6715, 3.5884],
+          [98.6715, 3.5877],
+          [98.6702, 3.5877],
+          [98.6702, 3.5884]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "GOR Veteran",
+        "kecamatan": "Medan Timur",
+        "luas_m2": 4200
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [98.6849, 3.5921],
+          [98.6857, 3.5921],
+          [98.6857, 3.5915],
+          [98.6849, 3.5915],
+          [98.6849, 3.5921]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "GOR Samudra",
+        "kecamatan": "Medan Kota",
+        "luas_m2": 3500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [98.7071, 3.5995],
+          [98.7079, 3.5995],
+          [98.7079, 3.5989],
+          [98.7071, 3.5989],
+          [98.7071, 3.5995]
+        ]]
+      }
+    }
+  ]
+}

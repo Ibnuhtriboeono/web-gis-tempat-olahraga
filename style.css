@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #1f2937;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #ffffff;
+  border-bottom: 1px solid #ccc;
+}
+
+.toolbar select,
+.toolbar input {
+  padding: 6px;
+  font-size: 13px;
+}
+
+#statistik {
+  margin-left: auto;
+  font-weight: bold;
+}
+
+#map {
+  height: calc(100vh - 170px);
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 6px;
+  background: #f1f1f1;
+}

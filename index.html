@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGIS Fasilitas Olahraga Kota Medan</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>WebGIS Fasilitas Olahraga Kota Medan</h2>
+  <p></p>
+</header>
+
+<div class="toolbar">
+  <select id="filter">
+    <option value="all">Semua Kecamatan</option>
+  </select>
+
+  <input
+    type="text"
+    id="search"
+    placeholder="Cari nama fasilitas (contoh: gor samudra)"
+  >
+
+  <div id="statistik">Total luas: -</div>
+</div>
+
+<div id="map"></div>
+
+<footer>
+  Sumber data: OpenStreetMap | WebGIS Leaflet
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
